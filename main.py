@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Printer excuse entry for the make.fun one-line bounty.
 
-The whole entry is a single sentence: the printer, having read the
-thesis title, panics on the student's behalf, eats the weakest page,
-and blinks orange as an early warning before the advisor sees it.
+The whole entry is a single sentence: the printer smells the thesis
+deadline, panics on the student's behalf, eats the weakest page, and
+blinks orange as an early warning before the advisor sees it.
 """
 
 LINE = (
-    "I read your thesis title, panicked on your behalf, ate page 47, "
-    "and blinked orange: that chapter needed a rewrite before your "
-    "advisor saw it."
+    "I smelled your thesis deadline, panicked on your behalf, ate "
+    "page 47, and blinked orange: that chapter needed a rewrite "
+    "before your advisor saw it."
 )
 
 LIMIT = 160
@@ -32,4 +32,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-# Minor comment revision: clarify the one-line entry point.
