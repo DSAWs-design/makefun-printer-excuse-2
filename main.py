@@ -32,3 +32,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Minor comment revision: clarify the one-line entry point.
